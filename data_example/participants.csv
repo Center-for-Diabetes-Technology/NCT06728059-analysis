@@ -1,0 +1,13 @@
+id,admission,sequence,age,t1d_duration,bmi,hba1c_percent,tdi_7day,gender,race,ethnicity
+900101,1,BPS_BPRL,32.4,28.7,30.3,7.2,63.0,Female,White,Not Hispanic or Latino
+900102,1,BPRL_BPS,37.7,28.6,28.6,7.8,30.7,Female,White,Not Hispanic or Latino
+900103,1,BPS_BPRL,21.9,10.3,30.9,7.3,30.3,Male,White,Not Hispanic or Latino
+900104,1,BPRL_BPS,45.0,5.3,24.5,8.3,46.1,Female,White,Not Hispanic or Latino
+900105,2,BPS_BPRL,31.8,30.4,23.4,8.1,69.0,Male,White,Not Hispanic or Latino
+900106,2,BPRL_BPS,30.3,15.0,28.9,8.1,44.3,Male,White,Hispanic or Latino
+900107,2,BPS_BPRL,54.0,16.1,28.4,7.2,53.1,Female,Asian,Not Hispanic or Latino
+900108,2,BPRL_BPS,36.7,22.4,29.5,8.4,42.0,Female,White,Not Hispanic or Latino
+900109,3,BPS_BPRL,55.3,5.5,25.5,6.5,30.0,Female,Asian,Not Hispanic or Latino
+900110,3,BPRL_BPS,30.0,12.5,27.8,6.4,41.3,Female,Black or African American,Not Hispanic or Latino
+900111,3,BPS_BPRL,41.7,23.7,29.9,7.0,56.2,Male,Black or African American,Not Hispanic or Latino
+900112,3,BPRL_BPS,50.1,37.5,31.5,6.8,50.6,Male,Asian,Not Hispanic or Latino
