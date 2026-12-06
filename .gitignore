@@ -1,0 +1,13 @@
+# outputs
+results/
+
+# never commit study data: only the synthetic example is versioned
+data/
+*.mat
+*.xlsx
+
+# MATLAB / Python clutter
+*.asv
+*.m~
+__pycache__/
+.DS_Store
